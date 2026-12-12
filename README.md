@@ -2,7 +2,7 @@
 used python to create a double pendulum simulation : which is 2 pendulums connected together (prior reading about chaos theory) <br>
 simulation uses motion equations and RK 4th order method (Range Kutta), an integration method, for pendulum movement + matplotlib animation
 <br> physics behind a double pendulum: A first rod is attached to a fixed pivot.Then the second rod is attached to the first mass.So, both masses are free to swing and rotate (g=9.81m/s^2) 
-<br><br> Parameters --> <br>
+<br><br> <b> Parameters </b> --> <br>
 m1 (mass of 1st pendulum) = 1 kg <br>
 m2 (mass of 2nd pendulum) = 1 kg <br>
 L1	(length of the first rod) = 1 m <br>
